@@ -179,4 +179,6 @@ filterwarnings = [
 addopts = [
     "-n",
     "auto",
+    "--dist",
+    "worksteal"
 ]

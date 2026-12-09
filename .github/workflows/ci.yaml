@@ -45,11 +45,13 @@ jobs:
     - name: ruff check
       uses: astral-sh/ruff-action@v4.1.0
       with:
-        args: check pyhap tests benchmarks scripts/gen_hap_types.py
+        args: check
+        src: pyhap tests benchmarks scripts/gen_hap_types.py
     - name: ruff format check
       uses: astral-sh/ruff-action@v4.1.0
       with:
-        args: format --check pyhap tests benchmarks scripts/gen_hap_types.py
+        args: format --check
+        src: pyhap tests benchmarks scripts/gen_hap_types.py
     - name: Type check with tox
       run: TOXENV=ty tox
     - name: Docs with tox
